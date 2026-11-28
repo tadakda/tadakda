@@ -4,7 +4,7 @@
 - ut austin '21, bachelor's in computer science, minor in ux design
 - learning: swift, agentic development, Chopin's [Etude op. 10 no. 1](https://www.youtube.com/watch?v=9E82wwNc7r8)
 
-wanna collab on something cool? please reach out at kevindao2006@gmail.com
+feel free to reach out: kevindao2006@gmail.com
 
 <!--
 **tadakda/tadakda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
